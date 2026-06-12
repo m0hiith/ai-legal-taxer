@@ -1,0 +1,95 @@
+PROFESSIONAL SERVICES AND TAX COMPLIANCE AGREEMENT (VERSION 1)
+
+This Agreement is entered into on 1 April 2025 between Meridian Advisory LLP
+("Service Provider") and Bluestone Manufacturing Pvt. Ltd. ("Client").
+
+SECTION 1. DEFINITIONS
+
+1.1 "Services" means the tax compliance, bookkeeping, and audit-support
+services described in Schedule A.
+1.2 "Fees" means the amounts payable under Section 4.
+1.3 "Confidential Information" means any non-public business, financial, or
+tax information disclosed by either party.
+1.4 "Applicable Law" means all statutes, rules, and regulations governing
+taxation and financial reporting in the Client's jurisdiction.
+
+SECTION 2. SCOPE OF SERVICES
+
+2.1 The Service Provider shall prepare and file the Client's quarterly GST
+returns no later than the 18th day of the month following each quarter.
+2.2 The Service Provider shall prepare the Client's annual corporate income
+tax return and submit a draft to the Client at least 21 days before the
+statutory filing deadline.
+2.3 The Service Provider shall maintain the Client's books of account on a
+monthly basis and deliver a management report within 10 business days of
+each month-end.
+2.4 Audit support services are limited to 40 hours per financial year.
+Additional hours are billed at the rate in Schedule B.
+
+SECTION 3. CLIENT OBLIGATIONS
+
+3.1 The Client shall provide all source documents (invoices, bank statements,
+payroll records) within 5 business days of the end of each month.
+3.2 The Client shall designate a finance officer as a single point of contact.
+3.3 The Client warrants that all information provided is accurate and
+complete to the best of its knowledge.
+3.4 The Client shall retain original records for a period of 6 years.
+
+SECTION 4. FEES AND PAYMENT
+
+4.1 The Client shall pay a fixed monthly retainer of INR 1,50,000, payable
+within 15 days of invoice.
+4.2 Late payments accrue interest at 12% per annum, calculated daily.
+4.3 Out-of-pocket expenses are reimbursable at cost, subject to prior written
+approval for any single expense exceeding INR 10,000.
+4.4 Fees are exclusive of applicable taxes, which shall be charged in
+addition.
+
+SECTION 5. TERM AND TERMINATION
+
+5.1 This Agreement commences on 1 April 2025 and continues for an initial
+term of 24 months.
+5.2 Either party may terminate for convenience with 60 days' written notice.
+5.3 Either party may terminate immediately for material breach if the breach
+remains uncured 30 days after written notice.
+5.4 Upon termination, the Service Provider shall hand over all working
+papers within 30 days, subject to payment of outstanding Fees.
+
+SECTION 6. CONFIDENTIALITY
+
+6.1 Each party shall keep Confidential Information secret for a period of
+3 years after termination.
+6.2 Disclosure is permitted where required by law, a regulator, or a court,
+provided the disclosing party gives prompt notice where lawful.
+
+SECTION 7. LIABILITY
+
+7.1 The Service Provider's aggregate liability under this Agreement is
+capped at the total Fees paid in the 12 months preceding the claim.
+7.2 Neither party is liable for indirect or consequential loss.
+7.3 Nothing limits liability for fraud or willful misconduct.
+
+SECTION 8. DATA PROTECTION
+
+8.1 The Service Provider shall process Client personal data only as needed
+to perform the Services and shall apply reasonable technical safeguards.
+
+SECTION 9. GOVERNING LAW AND DISPUTES
+
+9.1 This Agreement is governed by the laws of India.
+9.2 Disputes shall first be referred to good-faith negotiation between
+senior management for 30 days, failing which they shall be resolved by
+arbitration in Bengaluru under the Arbitration and Conciliation Act, 1996,
+by a sole arbitrator.
+
+SCHEDULE A. SERVICES DESCRIPTION
+
+A.1 Monthly bookkeeping and ledger maintenance.
+A.2 Quarterly GST return preparation and filing.
+A.3 Annual corporate income tax return preparation.
+A.4 Audit support during statutory audit (up to the cap in Section 2.4).
+
+SCHEDULE B. RATES
+
+B.1 Additional audit-support hours: INR 4,000 per hour.
+B.2 Ad-hoc advisory: INR 6,000 per hour, quoted in advance.

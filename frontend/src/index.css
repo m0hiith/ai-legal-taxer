@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Rendered markdown output */
+.prose-output h1, .prose-output h2, .prose-output h3 {
+  font-weight: 600;
+  margin: 0.9em 0 0.4em;
+  color: #1e293b;
+}
+.prose-output h1 { font-size: 1.15rem; }
+.prose-output h2 { font-size: 1.05rem; }
+.prose-output h3 { font-size: 1rem; }
+.prose-output p { margin: 0.5em 0; }
+.prose-output ul, .prose-output ol { margin: 0.5em 0 0.5em 1.4em; }
+.prose-output ul { list-style: disc; }
+.prose-output ol { list-style: decimal; }
+.prose-output li { margin: 0.25em 0; }
+.prose-output table { border-collapse: collapse; margin: 0.75em 0; font-size: 0.85em; width: 100%; }
+.prose-output th, .prose-output td { border: 1px solid #cbd5e1; padding: 0.4em 0.6em; text-align: left; vertical-align: top; }
+.prose-output th { background: #f1f5f9; }
+.prose-output code { background: #f1f5f9; padding: 0.1em 0.3em; border-radius: 0.25em; font-size: 0.9em; }
+.prose-output blockquote { border-left: 3px solid #cbd5e1; padding-left: 0.75em; color: #475569; margin: 0.5em 0; }
+.prose-output hr { margin: 0.9em 0; border-color: #e2e8f0; }
+.prose-output strong { font-weight: 600; }
+.prose-output input[type="checkbox"] { margin-right: 0.45em; }
